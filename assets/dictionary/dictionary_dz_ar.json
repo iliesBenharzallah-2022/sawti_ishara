@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "locale": "dz_ar",
+  "language_name": "العربية البسيطة / الدارجة الجزائرية (ArSL)",
+  "updated_at": "2026-12-23",
+  "categories": [
+    "تحية",
+    "تواصل",
+    "احتياجات",
+    "طوارئ وصحة",
+    "أسئلة",
+    "أشخاص",
+    "أماكن",
+    "وقت وأرقام"
+  ],
+  "entries": [
+    {
+      "id": "salam",
+      "word": "السلام عليكم",
+      "category": "تحية",
+      "keywords": ["سلام", "السلام", "السلام عليكم", "سلام عليكم", "سالم", "salam"],
+      "arsl_description": "رفع اليد اليمنى مفتوحة بجانب الرأس ثم تحريكها للأمام بلطف مع ابتسامة ترحيبية.",
+      "gesture": { "code": "wave_head", "two_hands": false, "motion": "wave", "location": "head", "hand_shape": "open", "expression": "smile", "repeat": 2 }
+    },
+    {
+      "id": "sabah_khair",
+      "word": "صباح الخير",
+      "category": "تحية",
+      "keywords": ["صباح", "صباح الخير", "صباح النور", "صباحو", "sbeh elkhir"],
+      "arsl_description": "رفع الذراع اليمنى كطلوع الشمس ثم وضع الكف المفتوح قرب الذقن وتحريكه للأمام.",
+      "gesture": { "code": "sun_rise_greet", "two_hands": true, "motion": "rise", "location": "chest", "hand_shape": "open", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "masa_khair",
+      "word": "مساء الخير",
+      "category": "تحية",
+      "keywords": ["مساء", "مساء الخير", "مساء النور", "مسا الخير", "عشية سعيدة"],
+      "arsl_description": "خفض اليد اليمنى بلطف مثل غروب الشمس ثم توجيه الكف للأمام بابتسامة هادئة.",
+      "gesture": { "code": "sun_set_greet", "two_hands": true, "motion": "lower", "location": "chest", "hand_shape": "open", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "kayfa_halak",
+      "word": "كيف حالك؟",
+      "category": "تحية",
+      "keywords": ["كيف حالك", "كيفاش راك", "واش راك", "واش راكي", "لاباس", "كيفك", "wach rak"],
+      "arsl_description": "مدّ اليدين معاً أمام الصدر مع تحريك خفيف للأمام وإمالة الرأس بملامح استفهام ودودة.",
+      "gesture": { "code": "how_are_you", "two_hands": true, "motion": "forward_tilt", "location": "chest", "hand_shape": "open_up", "expression": "question", "repeat": 1 }
+    },
+    {
+      "id": "ma_assalama",
+      "word": "مع السلامة",
+      "category": "تحية",
+      "keywords": ["مع السلامة", "بالسلامة", "بسلامة", "وداعا", "الى اللقاء", "تهلا في روحك", "باي"],
+      "arsl_description": "رفع اليد اليمنى والتلويح بها يميناً ويساراً بتحية وداع واضحة ومبتسمة.",
+      "gesture": { "code": "goodbye_wave", "two_hands": false, "motion": "wave", "location": "side", "hand_shape": "open", "expression": "smile", "repeat": 3 }
+    },
+    {
+      "id": "marhaba",
+      "word": "أهلاً ومرحباً",
+      "category": "تحية",
+      "keywords": ["اهلا", "مرحبا", "مرحبا بك", "اهلين", "تفضل", "marhba"],
+      "arsl_description": "فتح الذراعين معاً ثم تقريبهما نحو الصدر بحركة ترحيب واسعة ودافئة.",
+      "gesture": { "code": "welcome_arms", "two_hands": true, "motion": "open_in", "location": "chest", "hand_shape": "open", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "naam",
+      "word": "نعم",
+      "category": "تواصل",
+      "keywords": ["نعم", "ايه", "ايوا", "بصح", "موافق", "صحيح", "صحا", "oui", "ok"],
+      "arsl_description": "قبض اليد اليمنى وإمالتها للأعلى والأسفل مرتين مع إيماءة خفيفة بالرأس.",
+      "gesture": { "code": "nod_yes", "two_hands": false, "motion": "nod", "location": "shoulder", "hand_shape": "fist", "expression": "smile", "repeat": 2 }
+    },
+    {
+      "id": "la",
+      "word": "لا",
+      "category": "تواصل",
+      "keywords": ["لا", "لا لا", "مش", "ماشي", "ماكانش", "خطأ", "أرفض", "non"],
+      "arsl_description": "رفع السبابة اليمنى وتحريكها يميناً ويساراً بوضوح مع هزة خفيفة بالرأس.",
+      "gesture": { "code": "shake_no", "two_hands": false, "motion": "side_shake", "location": "shoulder", "hand_shape": "index", "expression": "serious", "repeat": 2 }
+    },
+    {
+      "id": "shukran",
+      "word": "شكراً",
+      "category": "تواصل",
+      "keywords": ["شكرا", "شكر", "بارك الله فيك", "يعيشك", "صحيت", "merci", "chokran"],
+      "arsl_description": "ملامسة الذقن بأطراف أصابع اليد اليمنى المفتوحة ثم دفعها للأمام نحو الشخص المقابل.",
+      "gesture": { "code": "thank_you", "two_hands": false, "motion": "chin_forward", "location": "chin", "hand_shape": "open", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "afwan",
+      "word": "عفواً",
+      "category": "تواصل",
+      "keywords": ["عفوا", "بلا مزية", "لا شكر على واجب", "ماكاين والو", "سهلة"],
+      "arsl_description": "بسط اليد اليمنى أمام الصدر وتحريكها في نصف دائرة خفيفة للخارج مع ابتسامة لطيفة.",
+      "gesture": { "code": "you_are_welcome", "two_hands": false, "motion": "arc_out", "location": "chest", "hand_shape": "open_up", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "min_fadlak",
+      "word": "من فضلك",
+      "category": "تواصل",
+      "keywords": ["من فضلك", "لو سمحت", "تعيش", "الله يخليك", "عافاك", "svp", "stp"],
+      "arsl_description": "وضع الكف اليمنى على الصدر وتحريكها بحركة دائرية هادئة مع تعبير مهذب.",
+      "gesture": { "code": "please_circle", "two_hands": false, "motion": "circle", "location": "chest", "hand_shape": "open", "expression": "gentle", "repeat": 2 }
+    },
+    {
+      "id": "asif",
+      "word": "آسف",
+      "category": "تواصل",
+      "keywords": ["اسف", "اعتذر", "سامحني", "سمحلي", "اسمحلي", "غلطت", "معذرة"],
+      "arsl_description": "قبض اليد اليمنى ووضعها على منتصف الصدر وتحريكها دائرياً مع ملامح اعتذار واضحة.",
+      "gesture": { "code": "sorry_chest", "two_hands": false, "motion": "circle", "location": "chest", "hand_shape": "fist", "expression": "sad", "repeat": 2 }
+    },
+    {
+      "id": "afham",
+      "word": "أفهم",
+      "category": "تواصل",
+      "keywords": ["افهم", "فهمت", "واضح", "مفهوم", "فهمتك", "استوعبت"],
+      "arsl_description": "الإشارة بالسبابة قرب الجبهة مع فتح الأصابع وإيماءة رأس تدل على الفهم.",
+      "gesture": { "code": "understand", "two_hands": false, "motion": "tap_head", "location": "head", "hand_shape": "index", "expression": "smile", "repeat": 2 }
+    },
+    {
+      "id": "la_afham",
+      "word": "لا أفهم",
+      "category": "تواصل",
+      "keywords": ["لا افهم", "ما فهمتش", "مافهمتش", "صعيب", "عاود", "لم افهم"],
+      "arsl_description": "تقريب السبابة من الجبهة مع تحريكها يميناً ويساراً وتقطيب خفيف للحاجبين.",
+      "gesture": { "code": "not_understand", "two_hands": false, "motion": "side_shake", "location": "head", "hand_shape": "index", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "ma",
+      "word": "ماء",
+      "category": "احتياجات",
+      "keywords": ["ماء", "الماء", "الما", "ما", "عطشان", "نشرب", "شرب", "قارورة ماء"],
+      "arsl_description": "تشكيل اليد بشكل كوب أو ثلاثة أصابع (حرف W) وتقريبها نحو الفم مرتين كحركة الشرب.",
+      "gesture": { "code": "drink_water", "two_hands": false, "motion": "to_mouth", "location": "mouth", "hand_shape": "cup", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "taam",
+      "word": "طعام / أكل",
+      "category": "احتياجات",
+      "keywords": ["طعام", "اكل", "الماكلة", "ماكلة", "جيعان", "ناكل", "خبز", "فطور", "عشاء"],
+      "arsl_description": "جمع أطراف أصابع اليد اليمنى وتقريبها إلى الفم مرتين كما في حركة الأكل.",
+      "gesture": { "code": "eat_food", "two_hands": false, "motion": "to_mouth", "location": "mouth", "hand_shape": "pinch", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "musaada",
+      "word": "مساعدة",
+      "category": "احتياجات",
+      "keywords": ["مساعدة", "ساعدني", "عاونوني", "عاوني", "اعانة", "نحتاج مساعدة", "aide"],
+      "arsl_description": "وضع اليد اليمنى مقبوضة على الكف اليسرى المفتوحة ثم رفعهما معاً للأعلى.",
+      "gesture": { "code": "help_lift", "two_hands": true, "motion": "rise", "location": "chest", "hand_shape": "support", "expression": "urgent", "repeat": 2 }
+    },
+    {
+      "id": "mirhad",
+      "word": "مرحاض",
+      "category": "احتياجات",
+      "keywords": ["مرحاض", "دورة المياه", "حمام", "طواليط", "بيت الخلاء", "تواليت", "wc"],
+      "arsl_description": "إظهار الإبهام بين السبابة والوسطى وتحريك اليد حركة خفيفة يميناً ويساراً.",
+      "gesture": { "code": "bathroom", "two_hands": false, "motion": "side_shake", "location": "side", "hand_shape": "fist_thumb", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "nawm",
+      "word": "نوم",
+      "category": "احتياجات",
+      "keywords": ["نوم", "انام", "نعست", "نعسان", "راقد", "نرقد", "تعبان"],
+      "arsl_description": "ضم الكفين معاً ووضعهما بجانب الخد مع إمالة الرأس قليلاً وإغماض خفيف للعينين.",
+      "gesture": { "code": "sleep_cheek", "two_hands": true, "motion": "tilt_hold", "location": "head", "hand_shape": "open", "expression": "calm", "repeat": 1 }
+    },
+    {
+      "id": "raha",
+      "word": "راحة",
+      "category": "احتياجات",
+      "keywords": ["راحة", "استراحة", "نرتاح", "ريح", "توقيف", "بوز", "شوية"],
+      "arsl_description": "مدّ اليدين للأمام ثم إنزالهما ببطء باتجاه الجانبين مع نفس هادئ.",
+      "gesture": { "code": "rest_down", "two_hands": true, "motion": "lower", "location": "chest", "hand_shape": "open", "expression": "calm", "repeat": 1 }
+    },
+    {
+      "id": "mal",
+      "word": "مال / نقود",
+      "category": "احتياجات",
+      "keywords": ["مال", "نقود", "دراهم", "فلوس", "صرف", "دينار", "ثمن", "دفع"],
+      "arsl_description": "حكّ الإبهام بالسبابة والوسطى في اليد اليمنى مرتين كحركة عدّ النقود.",
+      "gesture": { "code": "money_rub", "two_hands": false, "motion": "pinch_repeat", "location": "side", "hand_shape": "pinch", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "tabib",
+      "word": "طبيب",
+      "category": "طوارئ وصحة",
+      "keywords": ["طبيب", "دكتور", "لطبيب", "طبية", "فحص", "medecin", "docteur"],
+      "arsl_description": "وضع أصابع اليد اليمنى على معصم اليد اليسرى كما في فحص النبض.",
+      "gesture": { "code": "doctor_pulse", "two_hands": true, "motion": "tap_wrist", "location": "wrist", "hand_shape": "pinch", "expression": "serious", "repeat": 2 }
+    },
+    {
+      "id": "mustashfa",
+      "word": "مستشفى",
+      "category": "طوارئ وصحة",
+      "keywords": ["مستشفى", "سبيطار", "مصحة", "عيادة", "مصلحة", "استعجالات", "hopital"],
+      "arsl_description": "رسم علامة (+) بالسبابة اليمنى على أعلى الذراع اليسرى بوضوح.",
+      "gesture": { "code": "hospital_cross", "two_hands": true, "motion": "cross", "location": "arm", "hand_shape": "index", "expression": "serious", "repeat": 1 }
+    },
+    {
+      "id": "alam",
+      "word": "ألم",
+      "category": "طوارئ وصحة",
+      "keywords": ["الم", "وجع", "يوجعني", "سطر", "توجعني", "مريض", "مرض", "سخانة"],
+      "arsl_description": "توجيه السبابتين نحو بعضهما مع حركة نابضة خفيفة قرب مكان الألم وملامح متألمة.",
+      "gesture": { "code": "pain_pulse", "two_hands": true, "motion": "pulse", "location": "chest", "hand_shape": "index", "expression": "sad", "repeat": 3 }
+    },
+    {
+      "id": "dawa",
+      "word": "دواء",
+      "category": "طوارئ وصحة",
+      "keywords": ["دواء", "الدوا", "دوا", "حبة", "علاج", "شراب", "مهدئ"],
+      "arsl_description": "تحريك طرف الإصبع الأوسط على راحة اليد اليسرى بحركة دائرية ثم تقريبه من الفم.",
+      "gesture": { "code": "medicine_mix", "two_hands": true, "motion": "circle", "location": "chest", "hand_shape": "index", "expression": "serious", "repeat": 2 }
+    },
+    {
+      "id": "tawari",
+      "word": "طوارئ",
+      "category": "طوارئ وصحة",
+      "keywords": ["طوارئ", "خطر", "عاجل", "اسعاف", "مستعجل", "الاستعجالات", "نجدة", "انقذني"],
+      "arsl_description": "هزّ اليدين مفتوحتين بسرعة أمام الصدر مع ملامح استعجال واضحة للفت الانتباه.",
+      "gesture": { "code": "emergency_wave", "two_hands": true, "motion": "urgent_shake", "location": "shoulder", "hand_shape": "open", "expression": "urgent", "repeat": 3 }
+    },
+    {
+      "id": "shurta",
+      "word": "شرطة",
+      "category": "طوارئ وصحة",
+      "keywords": ["شرطة", "بوليس", "الامن", "عسكري", "درك", "police"],
+      "arsl_description": "وضع اليد اليمنى بشكل شارة على أعلى الجهة اليسرى من الصدر مرتين.",
+      "gesture": { "code": "police_badge", "two_hands": false, "motion": "tap_chest", "location": "chest", "hand_shape": "cup", "expression": "serious", "repeat": 2 }
+    },
+    {
+      "id": "himaya_madaniya",
+      "word": "حماية مدنية",
+      "category": "طوارئ وصحة",
+      "keywords": ["حماية", "حماية مدنية", "بومبية", "مطافئ", "اطفاء", "حريق", "نار", "اسعاف"],
+      "arsl_description": "وضع اليدين فوق الرأس كشكل خوذة ثم رفع إحداهما بحركة دائرية كضوء سيارة الإنقاذ.",
+      "gesture": { "code": "rescue_beacon", "two_hands": true, "motion": "circle_high", "location": "head", "hand_shape": "open", "expression": "urgent", "repeat": 2 }
+    },
+    {
+      "id": "ayna",
+      "word": "أين؟",
+      "category": "أسئلة",
+      "keywords": ["اين", "وين", "فين", "مكان", "في اي مكان"],
+      "arsl_description": "رفع السبابة اليمنى وتحريكها يميناً ويساراً بوضوح مع رفع الحاجبين بصيغة سؤال.",
+      "gesture": { "code": "where_q", "two_hands": false, "motion": "side_shake", "location": "side", "hand_shape": "index", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "mata",
+      "word": "متى؟",
+      "category": "أسئلة",
+      "keywords": ["متى", "وقتاش", "اي وقت", "الساعة", "على قداه"],
+      "arsl_description": "النقر بسبابة اليد اليمنى على معصم اليد اليسرى (مكان الساعة) بنظرة استفهامية.",
+      "gesture": { "code": "when_watch", "two_hands": true, "motion": "tap_wrist", "location": "wrist", "hand_shape": "index", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "man",
+      "word": "مَن؟",
+      "category": "أسئلة",
+      "keywords": ["من", "شكون", "من هو", "من هي", "اي شخص"],
+      "arsl_description": "وضع السبابة قرب الذقن مع حركة دائرية سريعة وملامح سؤال واضحة.",
+      "gesture": { "code": "who_q", "two_hands": false, "motion": "circle", "location": "chin", "hand_shape": "index", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "madha",
+      "word": "ماذا؟",
+      "category": "أسئلة",
+      "keywords": ["ماذا", "واش", "وشنوة", "ما هذا", "ايش", "شنو"],
+      "arsl_description": "بسط الكفين للأعلى أمام الصدر وتحريكهما للخارج بحركة استفهامية واضحة.",
+      "gesture": { "code": "what_q", "two_hands": true, "motion": "open_out", "location": "chest", "hand_shape": "open_up", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "limadha",
+      "word": "لماذا؟",
+      "category": "أسئلة",
+      "keywords": ["لماذا", "علاش", "لاه", "وش السبب", "بسبب"],
+      "arsl_description": "ملامسة الجبهة بأصابع اليد اليمنى ثم سحبها للأمام مع تحويلها لحركة سؤال.",
+      "gesture": { "code": "why_q", "two_hands": false, "motion": "forehead_out", "location": "head", "hand_shape": "pinch", "expression": "question", "repeat": 1 }
+    },
+    {
+      "id": "kam",
+      "word": "كم؟",
+      "category": "أسئلة",
+      "keywords": ["كم", "شحال", "قداه", "بشحال", "السعر", "العدد"],
+      "arsl_description": "فتح أصابع اليد اليمنى تباعاً بسرعة مع ملامح استفهام لمعرفة العدد أو الثمن.",
+      "gesture": { "code": "how_much", "two_hands": false, "motion": "pulse", "location": "side", "hand_shape": "open_up", "expression": "question", "repeat": 2 }
+    },
+    {
+      "id": "ana",
+      "word": "أنا",
+      "category": "أشخاص",
+      "keywords": ["انا", "اناني", "نفسي", "لي", "متاعي", "تاعي"],
+      "arsl_description": "الإشارة بالسبابة اليمنى مباشرة نحو منتصف الصدر بهدوء.",
+      "gesture": { "code": "point_me", "two_hands": false, "motion": "tap_chest", "location": "chest", "hand_shape": "index", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "anta",
+      "word": "أنت",
+      "category": "أشخاص",
+      "keywords": ["انت", "انتي", "انتم", "لك", "تاعك", "حضرتك"],
+      "arsl_description": "الإشارة بالسبابة اليمنى نحو الشخص المقابل بوضوح ولطف.",
+      "gesture": { "code": "point_you", "two_hands": false, "motion": "forward", "location": "chest", "hand_shape": "index", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "umm",
+      "word": "أم",
+      "category": "أشخاص",
+      "keywords": ["ام", "امي", "يما", "ماما", "الوالدة", "ميمة"],
+      "arsl_description": "ملامسة الخد أو الذقن بإبهام اليد المفتوحة مرتين بملامح دافئة.",
+      "gesture": { "code": "mother_chin", "two_hands": false, "motion": "tap_chin", "location": "chin", "hand_shape": "open", "expression": "smile", "repeat": 2 }
+    },
+    {
+      "id": "ab",
+      "word": "أب",
+      "category": "أشخاص",
+      "keywords": ["اب", "ابي", "بابا", "الوالد", "بوية"],
+      "arsl_description": "ملامسة الجبهة بإبهام اليد المفتوحة مرتين بوضوح واحترام.",
+      "gesture": { "code": "father_head", "two_hands": false, "motion": "tap_head", "location": "head", "hand_shape": "open", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "akh",
+      "word": "أخ",
+      "category": "أشخاص",
+      "keywords": ["اخ", "اخي", "خويا", "خوتي", "اخواني"],
+      "arsl_description": "لمس الجبهة بالسبابة ثم خفضها لمحاذاة سبابة اليد اليسرى أمام الصدر.",
+      "gesture": { "code": "brother_pair", "two_hands": true, "motion": "bring_together", "location": "chest", "hand_shape": "index", "expression": "smile", "repeat": 1 }
+    },
+    {
+      "id": "sadiq",
+      "word": "صديق",
+      "category": "أشخاص",
+      "keywords": ["صديق", "صاحبي", "صاحبتي", "رفيق", "زميل", "خو"],
+      "arsl_description": "تشابك السبابة اليمنى مع السبابة اليسرى مرتين رمزاً للصداقة والارتباط.",
+      "gesture": { "code": "friend_link", "two_hands": true, "motion": "hook", "location": "chest", "hand_shape": "index", "expression": "smile", "repeat": 2 }
+    },
+    {
+      "id": "bayt",
+      "word": "بيت / منزل",
+      "category": "أماكن",
+      "keywords": ["بيت", "منزل", "الدار", "دار", "سكني", "شقة", "حوش"],
+      "arsl_description": "جمع أطراف الكفين على شكل سقف مثلث ثم إنزالهما عمودياً كجدران البيت.",
+      "gesture": { "code": "house_roof", "two_hands": true, "motion": "roof_down", "location": "shoulder", "hand_shape": "open", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "madrasa",
+      "word": "مدرسة",
+      "category": "أماكن",
+      "keywords": ["مدرسة", "لمسيد", "جامعة", "قسم", "معهد", "دراسة", "نقرا", "ecole"],
+      "arsl_description": "التصفيق الخفيف بالكف اليمنى فوق الكف اليسرى المنبسطة مرتين.",
+      "gesture": { "code": "school_clap", "two_hands": true, "motion": "tap_palm", "location": "chest", "hand_shape": "open", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "saydaliya",
+      "word": "صيدلية",
+      "category": "أماكن",
+      "keywords": ["صيدلية", "فرماسي", "فارماسي", "صيدلي", "pharmacie"],
+      "arsl_description": "رسم إشارة الكأس أو الهلال على الكف اليسرى ثم الإشارة لرمز الدواء.",
+      "gesture": { "code": "pharmacy_cup", "two_hands": true, "motion": "circle", "location": "chest", "hand_shape": "cup", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "suq",
+      "word": "سوق",
+      "category": "أماكن",
+      "keywords": ["سوق", "مارشي", "المارشي", "متجر", "حانوت", "دكان", "نشري", "شراء"],
+      "arsl_description": "تحريك اليدين للخارج بالتناوب أمام الصدر كحركة العرض والشراء في السوق.",
+      "gesture": { "code": "market_trade", "two_hands": true, "motion": "alternating_out", "location": "chest", "hand_shape": "pinch", "expression": "neutral", "repeat": 2 }
+    },
+    {
+      "id": "masjid",
+      "word": "مسجد",
+      "category": "أماكن",
+      "keywords": ["مسجد", "جامع", "الجامع", "صلاة", "نصلي", "مسجد قريب"],
+      "arsl_description": "ضم اليدين لتشكيل قبة فوق مستوى الكتف مع خفضهما بلطف ووقار.",
+      "gesture": { "code": "mosque_dome", "two_hands": true, "motion": "dome", "location": "head", "hand_shape": "cup", "expression": "calm", "repeat": 1 }
+    },
+    {
+      "id": "alan",
+      "word": "الآن",
+      "category": "وقت وأرقام",
+      "keywords": ["الان", "ضرك", "درك", "دركا", "حالا", "ذروك", "دوك"],
+      "arsl_description": "خفض الكفين المفتوحتين للأعلى قليلاً ثم دفعهما للأسفل أمام الصدر دفعة واحدة.",
+      "gesture": { "code": "now_down", "two_hands": true, "motion": "lower", "location": "chest", "hand_shape": "open_up", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "alyawm",
+      "word": "اليوم",
+      "category": "وقت وأرقام",
+      "keywords": ["اليوم", "هاذ النهار", "نهار اليوم", "النهاردة", "اليوما"],
+      "arsl_description": "إشارة (الآن) متبوعة بفتح الكفين جانباً كحركة النهار والضوء.",
+      "gesture": { "code": "today_open", "two_hands": true, "motion": "lower_open", "location": "chest", "hand_shape": "open_up", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "ghadan",
+      "word": "غداً",
+      "category": "وقت وأرقام",
+      "keywords": ["غدا", "غدوة", "بكرة", "الغد", "نهار غدوة"],
+      "arsl_description": "وضع الإبهام قرب الخد ثم تدويره للأمام نحو المستقبل.",
+      "gesture": { "code": "tomorrow_arc", "two_hands": false, "motion": "arc_forward", "location": "chin", "hand_shape": "thumb", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "wahid",
+      "word": "واحد",
+      "category": "وقت وأرقام",
+      "keywords": ["واحد", "1", "مرة واحدة", "اول", "الأول", "حبة وحدة"],
+      "arsl_description": "رفع السبابة اليمنى فقط للأعلى بشكل مستقيم وواضح مع قبض بقية الأصابع.",
+      "gesture": { "code": "number_1", "two_hands": false, "motion": "hold_up", "location": "side", "hand_shape": "index", "expression": "neutral", "repeat": 1 }
+    },
+    {
+      "id": "ithnan",
+      "word": "اثنان",
+      "category": "وقت وأرقام",
+      "keywords": ["اثنان", "اثنين", "زوج", "2", "ثاني", "مرتين"],
+      "arsl_description": "رفع السبابة والوسطى معاً للأعلى على شكل الرقم اثنين بوضوح.",
+      "gesture": { "code": "number_2", "two_hands": false, "motion": "hold_up", "location": "side", "hand_shape": "two_fingers", "expression": "neutral", "repeat": 1 }
+    }
+  ]
+}
