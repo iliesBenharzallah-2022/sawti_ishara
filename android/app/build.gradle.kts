@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "dz.sawtiishara.sawti_ishara"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
