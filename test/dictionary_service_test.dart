@@ -78,24 +78,24 @@ void main() {
         jsonDecode(raw) as Map<String, dynamic>,
       );
 
-      expect(info.latestVersion, '1.0.0');
-      expect(info.buildNumber, 1);
+      expect(info.latestVersion, '1.0.1');
+      expect(info.buildNumber, 2);
       expect(info.releaseNotes, isNotEmpty);
       expect(info.apkUrl, startsWith('https://'));
 
       final newer = AppVersionInfo(
         latestVersion: '1.1.0',
-        buildNumber: 2,
+        buildNumber: 3,
         dictionaryVersion: '1.1.0',
         releaseNotes: 'تحديث تجريبي',
         apkUrl: info.apkUrl,
       );
       expect(
-        newer.isNewerThan(installedVersion: '1.0.0', installedBuildNumber: 1),
+        newer.isNewerThan(installedVersion: '1.0.1', installedBuildNumber: 2),
         isTrue,
       );
       expect(
-        info.isNewerThan(installedVersion: '1.0.0', installedBuildNumber: 1),
+        info.isNewerThan(installedVersion: '1.0.1', installedBuildNumber: 2),
         isFalse,
       );
       expect(AppVersionInfo.compareSemver('1.10.0', '1.2.0'), greaterThan(0));

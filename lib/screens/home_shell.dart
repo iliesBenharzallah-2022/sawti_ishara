@@ -59,10 +59,13 @@ class _HomeShellState extends State<HomeShell> {
   Timer? _sequenceTimer;
 
   String _spokenText = 'السلام عليكم، كيف حالك؟';
+  String _latestPartialWords = '';
+  bool _didTranslateSpeech = false;
   bool _isListening = false;
 
   String _detectedSentence = 'أحتاج إلى مساعدة، من فضلك';
   bool _isSpeaking = false;
+  Timer? _ttsSafetyTimer;
   String? _cameraStatusMessage;
 
   bool _isSyncingDict = false;
@@ -99,6 +102,7 @@ class _HomeShellState extends State<HomeShell> {
   @override
   void dispose() {
     _sequenceTimer?.cancel();
+    _ttsSafetyTimer?.cancel();
     unawaited(_speechService.cancel());
     unawaited(_ttsService.dispose());
     unawaited(_cameraService.dispose());
@@ -265,10 +269,21 @@ class _HomeShellState extends State<HomeShell> {
     }
   }
 
+  void _finalizePendingSpeech() {
+    final pending = _latestPartialWords.trim();
+    if (!_didTranslateSpeech && pending.isNotEmpty) {
+      _didTranslateSpeech = true;
+      _handleTypedText(pending);
+    }
+  }
+
   Future<void> _handleMicPressed() async {
     if (_isListening) {
       await _speechService.stopListening();
-      if (mounted) setState(() => _isListening = false);
+      if (mounted) {
+        setState(() => _isListening = false);
+        _finalizePendingSpeech();
+      }
       return;
     }
 
@@ -278,31 +293,45 @@ class _HomeShellState extends State<HomeShell> {
       return;
     }
 
-    setState(() => _isListening = true);
+    setState(() {
+      _isListening = true;
+      _latestPartialWords = '';
+      _didTranslateSpeech = false;
+    });
+
     final started = await _speechService.startListening(
       onResult: (words, isFinal) {
-        if (!mounted || words.trim().isEmpty) return;
-        setState(() => _spokenText = words);
+        if (!mounted) return;
+        final cleaned = words.trim();
+        if (cleaned.isNotEmpty) {
+          _latestPartialWords = cleaned;
+          setState(() => _spokenText = cleaned);
+        }
         if (isFinal) {
           setState(() => _isListening = false);
-          _handleTypedText(words);
+          _finalizePendingSpeech();
         }
       },
       onStatus: (status) {
         if (!mounted) return;
         if (status == 'done' || status == 'notListening') {
           setState(() => _isListening = false);
+          _finalizePendingSpeech();
         }
       },
       onError: (message) {
         if (!mounted) return;
         setState(() => _isListening = false);
+        _finalizePendingSpeech();
         _showHint(message);
       },
     );
 
     if (!started && mounted) {
       setState(() => _isListening = false);
+      if (_speechService.lastError != null) {
+        _showHint(_speechService.lastError!);
+      }
     }
   }
 
@@ -313,27 +342,53 @@ class _HomeShellState extends State<HomeShell> {
       return;
     }
 
+    _ttsSafetyTimer?.cancel();
     setState(() => _isSpeaking = true);
-    await _ttsService.initialize(
+
+    final ready = await _ttsService.initialize(
       onStart: () {
         if (mounted) setState(() => _isSpeaking = true);
       },
       onComplete: () {
+        _ttsSafetyTimer?.cancel();
         if (mounted) setState(() => _isSpeaking = false);
       },
-      onError: (_) {
+      onError: (err) {
+        _ttsSafetyTimer?.cancel();
         if (mounted) {
           setState(() => _isSpeaking = false);
-          _showHint('تعذر تشغيل النطق الصوتي على هذا الجهاز.');
+          _showHint('تعذر النطق الصوتي: تأكد من تثبيت صوت عربي في إعدادات الهاتف.');
         }
       },
     );
 
-    final ok = await _ttsService.speak(text);
-    if (!ok && mounted) {
-      setState(() => _isSpeaking = false);
-      _showHint('خدمة النطق العربي غير متاحة على هذا الجهاز حالياً.');
+    if (!ready) {
+      if (mounted) {
+        setState(() => _isSpeaking = false);
+        _showHint(
+          _ttsService.lastError ??
+              'خدمة النطق العربي غير متاحة على هذا الجهاز حالياً.',
+        );
+      }
+      return;
     }
+
+    final ok = await _ttsService.speak(text);
+    if (!ok) {
+      if (mounted) {
+        setState(() => _isSpeaking = false);
+        _showHint(
+          _ttsService.lastError ??
+              'تعذر تشغيل النطق الصوتي العربي على هذا الجهاز.',
+        );
+      }
+      return;
+    }
+
+    // مؤقت أمان لإعادة الزر لحالته الطبيعية إذا لم يُرسل محرك الهاتف إشارة الانتهاء
+    _ttsSafetyTimer = Timer(const Duration(seconds: 8), () {
+      if (mounted && _isSpeaking) setState(() => _isSpeaking = false);
+    });
   }
 
   Future<void> _ensureCameraReady() async {

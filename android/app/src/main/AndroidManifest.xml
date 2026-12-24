@@ -51,10 +51,16 @@
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
         <!-- Text-to-Speech engine discovery -->
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
+        <package android:name="com.google.android.googlequicksearchbox" />
+        <package android:name="com.google.android.as" />
+        <package android:name="com.google.android.tts" />
         <!-- External browser / APK installer intents -->
         <intent>
             <action android:name="android.intent.action.VIEW" />

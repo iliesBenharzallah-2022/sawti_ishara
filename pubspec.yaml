@@ -1,7 +1,7 @@
 name: sawti_ishara
 description: "صوتي إشارة - تطبيق تواصل ثنائي الاتجاه مع الصم والبكم في الجزائر بالعربية البسيطة"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.14.0
